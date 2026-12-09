@@ -1739,6 +1739,7 @@ textarea.form-control {
 
 .footer-contact-mini {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.55rem;
 }
 
